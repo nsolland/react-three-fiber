@@ -2,6 +2,8 @@
 module.exports = {
   preset: 'ts-jest',
   testEnvironment: 'jsdom',
+  // Preserve the existing snapshot serialization when using Jest 29.
+  snapshotFormat: { escapeString: true, printBasicPrototype: true },
   testPathIgnorePatterns: ['/node_modules/'],
   globals: {
     'ts-jest': {

@@ -37,12 +37,13 @@
     ]
   },
   "dependencies": {
-    "@babel/runtime": "^7.17.8",
+    "@babel/runtime": "^7.26.10",
     "eslint": "^8.12.0"
   },
   "devDependencies": {
     "@types/eslint": "^8.4.10",
     "@types/lodash": "^4.14.191",
+    "@types/prettier": "^2.7.3",
     "lodash": "^4.18.1",
     "prettier": "^2.6.1",
     "ts-node": "^10.9.1"
